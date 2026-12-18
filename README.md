@@ -242,8 +242,8 @@ supabase/
 
 ## Author
 
-Built by **G Nandakishore Reddy**.
+Built by [G Nandakishore Reddy](https://www.nandakishore.dev).
 
-Portfolio / GitHub:
-
-- [https://github.com/N9601](https://github.com/N9601)
+- Case study: [nandakishore.dev/projects/algowizard](https://www.nandakishore.dev/projects/algowizard)
+- Portfolio: [nandakishore.dev](https://www.nandakishore.dev)
+- GitHub: [@N9601](https://github.com/N9601)
